@@ -1,5 +1,7 @@
 # AgendaSim
 
+[![CI](https://github.com/GabrielLeandroSilva/agendasim/actions/workflows/ci.yml/badge.svg)](https://github.com/GabrielLeandroSilva/agendasim/actions/workflows/ci.yml)
+
 > Agendamento online para salões de beleza: o salão monta serviços e horários, compartilha um link público e recebe agendamentos — o cliente escolhe o melhor horário sem trocar mensagem.
 
 Monorepo full-stack: **SvelteKit** no front, **Hono** em **Cloudflare Workers** na API e **PostgreSQL (Neon)** com **Drizzle ORM**.
@@ -121,6 +123,17 @@ Projeto em desenvolvimento — ainda **sem deploy público** (web e API rodam lo
 - [ ] validar entrada (ex.: Zod) e limitar CORS por ambiente
 - [ ] deploy: API no Cloudflare Workers + web na Vercel/Cloudflare Pages (com `BASE_URL` da API por variável de ambiente)
 - [ ] testes e CI
+
+## Qualidade e testes
+
+```bash
+pnpm check      # svelte-check no apps/web
+pnpm typecheck  # tsc --noEmit no apps/api
+pnpm test       # Vitest — hash de senha e JWT (apps/api/src/auth.test.ts)
+pnpm build      # build do web + dry-run do Worker (wrangler deploy --dry-run)
+```
+
+O workflow [`.github/workflows/ci.yml`](.github/workflows/ci.yml) roda check, typecheck, testes e build em cada push/PR para `main` (Node 22 + pnpm 11), sem deploy, sem banco e sem segredos.
 
 ## Licença
 

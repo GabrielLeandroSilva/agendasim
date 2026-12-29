@@ -6,7 +6,9 @@
   "description": "Agendamento online para salões de beleza — SvelteKit + Hono + Cloudflare Workers + Neon + Drizzle",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "turbo test",
+    "check": "turbo check",
+    "typecheck": "turbo typecheck",
     "dev": "turbo dev",
     "build": "turbo build"
   },

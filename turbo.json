@@ -8,6 +8,9 @@
     "build": {
       "dependsOn": ["^build"],
       "outputs": [".svelte-kit/**", "dist/**"]
-    }
+    },
+    "test": {},
+    "check": {},
+    "typecheck": {}
   }
 }

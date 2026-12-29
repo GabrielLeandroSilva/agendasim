@@ -9,6 +9,7 @@ node_modules/
 .svelte-kit/
 dist/
 .wrangler/
+.turbo/
 
 # drizzle
 drizzle/
