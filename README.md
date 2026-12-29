@@ -4,6 +4,14 @@
 
 Monorepo full-stack: **SvelteKit** no front, **Hono** em **Cloudflare Workers** na API e **PostgreSQL (Neon)** com **Drizzle ORM**.
 
+## Capturas
+
+Interface real do SvelteKit rodando localmente, com a API respondida por um stub que segue o contrato descrito abaixo (o projeto ainda não tem deploy público — ver *Estado do projeto e limitações conhecidas*). Dados de demonstração do salão "Studio Bella".
+
+| Serviços | Dia e horário |
+|---|---|
+| <img src="docs/screenshots/servicos.png" width="280" alt="Página pública do salão com a lista de serviços, duração e preço" /> | <img src="docs/screenshots/horarios.png" width="280" alt="Escolha de dia e horário, com horários ocupados desabilitados" /> |
+
 ## Funcionalidades
 
 - **Página pública do salão** (`/salao/[slug]`): dados do salão, serviços, horários de funcionamento e disponibilidade por data
